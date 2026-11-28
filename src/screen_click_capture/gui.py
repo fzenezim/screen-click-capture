@@ -97,9 +97,9 @@ class GUIApp:
             fg=self._status_color,
             bg=_COLOR_BG,
             padx=20,
-            pady=(12, 4),
+            pady=12,
         )
-        lbl_status.pack()
+        lbl_status.pack(pady=(0, 4))
 
         # label de sessão/pasta
         self._session_var = tk.StringVar(value=f"Base: {self._out_base}")
@@ -120,9 +120,8 @@ class GUIApp:
             font=("Segoe UI", 11),
             fg=_COLOR_FG,
             bg=_COLOR_BG,
-            pady=(0, 8),
         )
-        lbl_count.pack()
+        lbl_count.pack(pady=(0, 8))
 
         # dica de hotkey
         lbl_hint = tk.Label(
@@ -131,9 +130,8 @@ class GUIApp:
             font=("Segoe UI", 9),
             fg="#9e9e9e",
             bg=_COLOR_BG,
-            pady=(0, 10),
         )
-        lbl_hint.pack()
+        lbl_hint.pack(pady=(0, 10))
 
         # aplica o estado atual (pode já ser recording)
         self._apply_state(self._state)

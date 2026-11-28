@@ -85,9 +85,9 @@ def _run_gui(base: Path, hotkey: str) -> int:
     lbl_status = tk.Label(
         root, textvariable=status_var,
         font=("Segoe UI", 16, "bold"),
-        fg=_COLOR_MONITORING, bg=_COLOR_BG, padx=20, pady=(12, 4),
+        fg=_COLOR_MONITORING, bg=_COLOR_BG, padx=20, pady=12,
     )
-    lbl_status.pack()
+    lbl_status.pack(pady=(0, 4))
     lbl_session = tk.Label(
         root, textvariable=session_var,
         font=("Consolas", 9), fg="#616161", bg=_COLOR_BG,
@@ -95,14 +95,14 @@ def _run_gui(base: Path, hotkey: str) -> int:
     lbl_session.pack(pady=(0, 2))
     lbl_count = tk.Label(
         root, textvariable=count_var,
-        font=("Segoe UI", 11), fg=_COLOR_FG, bg=_COLOR_BG, pady=(0, 8),
+        font=("Segoe UI", 11), fg=_COLOR_FG, bg=_COLOR_BG,
     )
-    lbl_count.pack()
+    lbl_count.pack(pady=(0, 8))
     lbl_hint = tk.Label(
         root, text=f"Pressione {hotkey.upper()} para gravar/parar",
-        font=("Segoe UI", 9), fg="#9e9e9e", bg=_COLOR_BG, pady=(0, 10),
+        font=("Segoe UI", 9), fg="#9e9e9e", bg=_COLOR_BG,
     )
-    lbl_hint.pack()
+    lbl_hint.pack(pady=(0, 10))
 
     _root = root
 
