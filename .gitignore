@@ -5,4 +5,5 @@ __pycache__/
 capturas/
 build/
 dist/
+deps/
 *.egg-info/
